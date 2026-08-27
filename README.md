@@ -1,5 +1,10 @@
 # 🍽️ Zomato Restaurant Data Analysis
 
+<img width="1918" height="981" alt="Screenshot 2026-08-27 170739" src="https://github.com/user-attachments/assets/bc7bdcc8-e712-4804-a7e0-c90585cc5837" />
+<img width="1916" height="972" alt="Screenshot 2026-08-27 170719" src="https://github.com/user-attachments/assets/eaea655f-5e78-469f-8039-945cb336be72" />
+<img width="1914" height="951" alt="Screenshot 2026-08-27 170646" src="https://github.com/user-attachments/assets/c895af8b-46dc-4bac-abf1-f58fc492aff8" />
+
+
 ## 📌 Project Overview
 
 This project is an **exploratory data analysis (EDA) of Zomato restaurant data** designed to uncover useful insights about restaurants, cuisines, customer preferences, pricing, ratings, locations, and ordering behavior.
