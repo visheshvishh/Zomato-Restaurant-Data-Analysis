@@ -1,4 +1,4 @@
-# 🍽️ Zomato Restaurant Data Analysis
+#  Zomato Restaurant Data Analysis
 
 <img width="1918" height="981" alt="Screenshot 2026-08-27 170739" src="https://github.com/user-attachments/assets/bc7bdcc8-e712-4804-a7e0-c90585cc5837" />
 <img width="1916" height="972" alt="Screenshot 2026-08-27 170719" src="https://github.com/user-attachments/assets/eaea655f-5e78-469f-8039-945cb336be72" />
